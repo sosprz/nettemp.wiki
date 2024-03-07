@@ -12,6 +12,8 @@ On Rules#Timer=1 do
       timerSet,1,60 
 endon
 ```
+1. Reboot ESPEasy
+
 # screenshots
 ![image](https://github.com/sosprz/nettemp/assets/2173677/b4361428-4976-4036-b875-155f7cdccbda)
 ![image](https://github.com/sosprz/nettemp/assets/2173677/883dd108-5c65-48df-8eca-1536aa2fa86c)
