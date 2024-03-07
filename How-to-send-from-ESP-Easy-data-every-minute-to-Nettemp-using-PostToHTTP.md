@@ -4,6 +4,8 @@
 1. Set rule
 1. Reboot ESPEasy
 
+
+# ESP Rule
 ```
 On System#Boot do   
   timerSet,1,60
