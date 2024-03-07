@@ -12,7 +12,7 @@ On Rules#Timer=1 do
       timerSet,1,60 
 endon
 ```
-
+# screenshots
 ![image](https://github.com/sosprz/nettemp/assets/2173677/165bce19-6707-4bc3-ba5b-185dce93db6e)
 ![image](https://github.com/sosprz/nettemp/assets/2173677/b4361428-4976-4036-b875-155f7cdccbda)
 ![image](https://github.com/sosprz/nettemp/assets/2173677/4ccf8c6e-7958-4bad-a03a-8f45c263fd8b)
