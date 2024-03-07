@@ -1,7 +1,9 @@
 1. Open port without TLS in docker compose 
 1. Copy token from Nettemp settings
 1. Turn on RULE in ESP EASY, tools > advanced
-1. Set rule:
+1. Set rule
+1. Reboot ESPEasy
+
 ```
 On System#Boot do   
   timerSet,1,60
@@ -12,7 +14,6 @@ On Rules#Timer=1 do
       timerSet,1,60 
 endon
 ```
-1. Reboot ESPEasy
 
 # screenshots
 ![image](https://github.com/sosprz/nettemp/assets/2173677/b4361428-4976-4036-b875-155f7cdccbda)
